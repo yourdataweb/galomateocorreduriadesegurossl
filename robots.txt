@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://galomateocorreduriadesegurossl.vilanovailageltru.info/sitemap.xml
