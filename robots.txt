@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://galomateocorreduriadesegurossl.vilanovailageltru.info/sitemap.xml
+Sitemap: https://galo-mateo-correduria-de-seguros-s-l.vilanovailageltru.info/sitemap.xml
